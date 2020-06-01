@@ -1,6 +1,6 @@
 Welcome to Gorgonzola Wiki-page
 
-* [1. Introduction and Goal](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/1.-Introduction)
+* [1. Introduction](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/1.-Introduction)
 * [4. As Is Business Process](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/4.-As-Is-Business-Process)
 * [5. To Be Business Process](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/5.-To-Be-Business-Process)
 * [6. Benefits](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/6.-Benefits)
