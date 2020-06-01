@@ -1,8 +1,6 @@
 Welcome to Gorgonzola Wiki-page
 
 * [1. Introduction and Goal](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/1.-Introduction)
-* [2. SBB Company](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/2.-SBB-Company)
-* [3. Initial Situation](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/3.-Initial-Situation)
 * [4. As Is Business Process](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/4.-As-Is-Business-Process)
 * [5. To Be Business Process](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/5.-To-Be-Business-Process)
 * [6. Benefits](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/6.-Benefits)
