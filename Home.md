@@ -1,4 +1,4 @@
-Welcome to our Gorgonzola Wiki-page! We are pleased to present the Digitalization of Job Reporting Obligation Process inspired by a part of SBB recruitment. Below is our table of contents.
+Welcome to our Gorgonzola Wiki-page! We are pleased to present the Digitalization of Job Reporting Obligation Process inspired by a part of SBB recruitment. In this Wiki-page, firstly you will find the background information. Then, the as-is process is depicted in order to identify existing pain points. Next, we suggest potential digitalization in the to-be process, followed by technical solution approach. Finally, in the conclusion we show the benefits to the HR team from the fully automated process. Below is our table of contents.
 
 * [1. Introduction](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/1.-Introduction)
 * [2. As Is Business Process](https://github.com/DigiBP/DigiBP_Gorgonzola/wiki/2.-As-Is-Business-Process)
